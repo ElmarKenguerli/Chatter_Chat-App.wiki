@@ -1,0 +1,5 @@
+Welcome to the Chatter_Chat-App wiki!
+
+Please view the project report below :)
+
+[Networks Assignment Report.pdf](https://github.com/ElmarKenguerli/Chatter_Chat-App/files/9984318/Networks.Assignment.Report.pdf)
